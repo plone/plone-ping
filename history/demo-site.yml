@@ -1,7 +1,7 @@
 url: https://demo.plone.org
-status: up
-code: 200
-responseTime: 1357
-lastUpdated: 2026-12-09T23:09:42.516Z
+status: down
+code: 404
+responseTime: 753
+lastUpdated: 2026-12-10T00:36:40.596Z
 startTime: 2026-07-07T00:33:29.422Z
 generator: Upptime <https://github.com/upptime/upptime>
