@@ -100,7 +100,7 @@
       "2026-11-11": 25,
       "2026-11-16": 949,
       "2026-11-15": 12,
-      "2026-12-30": 742,
+      "2026-12-30": 752,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -245,7 +245,7 @@
     "uptime": "84.23%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "8.59%",
+    "uptimeMonth": "8.57%",
     "uptimeYear": "84.23%",
     "time": 1104,
     "timeDay": 1286,
@@ -255,7 +255,7 @@
     "dailyMinutesDown": {
       "2026-08-14": 17,
       "2026-09-02": 17,
-      "2026-12-30": 742,
+      "2026-12-30": 752,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -291,17 +291,17 @@
     "url": "https://demo.plone.org",
     "icon": "https://icons.duckduckgo.com/ip3/demo.plone.org.ico",
     "slug": "demo-site",
-    "status": "down",
+    "status": "up",
     "uptime": "97.34%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "99.58%",
-    "uptimeMonth": "93.47%",
+    "uptimeDay": "99.25%",
+    "uptimeWeek": "99.48%",
+    "uptimeMonth": "93.44%",
     "uptimeYear": "97.34%",
-    "time": 714,
-    "timeDay": 953,
-    "timeWeek": 754,
-    "timeMonth": 692,
-    "timeYear": 714,
+    "time": 713,
+    "timeDay": 816,
+    "timeWeek": 735,
+    "timeMonth": 689,
+    "timeYear": 713,
     "dailyMinutesDown": {
       "2026-07-07": 42,
       "2026-07-09": 53,
@@ -363,7 +363,7 @@
       "2026-12-23": 17,
       "2026-12-27": 17,
       "2026-12-29": 25,
-      "2026-12-30": 0
+      "2026-12-30": 11
     }
   }
 ]
